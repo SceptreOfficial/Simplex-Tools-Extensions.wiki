@@ -9,7 +9,6 @@ Common:
 		- Ambient idle animations (off by default)
 
 Civilians:
-(Older code: May need restructured and optimized)
 
 	- Ambient aircraft
 		- Random aircraft flybys that can be customized with CBA settings
@@ -24,7 +23,6 @@ Civilians:
 		- Automatically applied to civilians spawned via STX
 
 Military: 
-(Older code: May need restructured and optimized)
 
 	- AI management system for groups to fulfill certain tasks and respond to threats automatically.
 	- Occupy module to automatically populate an area with military AI
