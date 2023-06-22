@@ -1,4 +1,13 @@
-## Assignment Modules
+## Setup
+
+### Zeus
+1. Place the AI groups you wish to assign. The location of the group leader determines the origin point of the group.
+2. Select the desired assignment module and place on any member of the group. You can also place the module on the ground to start the selection function: Select all the groups you wish to assign and hit the Enter key.
+3. Set your desired settings using the assignment dialog, and the AI will then be assigned to the management system.
+
+***Be aware: Zeus players should refrain from modifying any group waypoints, as this could break the group's functionality within the system. If zeus deletes a waypoint, the system will reset the group. This does not apply to 'Free' groups, unless the group is currently fulfilling a request.***
+
+## Assignments
 
 There are currently 5 different assignments that can be applied to AI. These basically setup the idle roles for the AI when it is not engaged.
 Each assignment module has some different settings, but each module has these fundamental options:
