@@ -1,5 +1,3 @@
-**Documentation may be out-of-date**
-
 ## Assignment Modules
 
 There are currently 5 different assignments that can be applied to AI. These basically setup the idle roles for the AI when it is not engaged.
