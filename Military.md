@@ -5,7 +5,7 @@
 2. Select the desired assignment module and place on any member of the group. You can also place the module on the ground to start the selection function: Select all the groups you wish to assign and hit the Enter key.
 3. Set your desired settings using the assignment dialog, and the AI will then be assigned to the management system.
 
-***Be aware: Zeus players should refrain from modifying any group waypoints, as this could break the group's functionality within the system. If zeus deletes a waypoint, the system will reset the group. This does not apply to 'Free' groups, unless the group is currently fulfilling a request.***
+***Be aware: Zeus players should refrain from modifying any group waypoints, as this could break the group's functionality within the system. If zeus deletes a waypoint, the system will reset the group. This does not apply to 'Free' groups, unless the group is currently fulfilling a request. This is also important for any other scripts that would delete AI waypoints. If an external script deletes waypoints, then it's almost guaranteed to break things.***
 
 ## Assignments
 
